@@ -90,5 +90,10 @@ repos:
       - id: check-json
       - id: check-added-large-files
         args: ['--maxkb=1000']
+        exclude: '\.pdf$'
+      - id: check-added-large-files
+        name: check for added large PDFs (20 MB limit)
+        args: ['--maxkb=20000']
+        files: '\.pdf$'
       - id: check-merge-conflict
       - id: debug-statements
